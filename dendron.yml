@@ -13,7 +13,7 @@ site:
     usePrettyRefs: true
     title: My Notes
     assetsPrefix: My-Notes
-    siteUrl: https://shafayat1004.github.io
+    siteUrl: https://www.shafayat.bd
     description: Personal knowledge space
     siteLastModified: true
     gh_edit_branch: main
